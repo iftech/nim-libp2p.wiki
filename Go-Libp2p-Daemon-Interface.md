@@ -24,7 +24,7 @@ cd ..
 
 # Usage 
 ## Example
-Try out the chat example as shown [here]():
+Try out the chat example. Full code can be found [here](https://github.com/status-im/nim-libp2p/blob/master/examples/chat.nim):
 
 ```bash
 nim c -r --threads:on examples\chat.nim
