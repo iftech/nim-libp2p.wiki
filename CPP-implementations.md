@@ -1,2 +1,0 @@
-- For sharding simulation/research: https://github.com/jannikluhn/sharding-netsim
-- For Aleth C++ ethereum client: https://github.com/ethereum/aleth/tree/master/libp2p
